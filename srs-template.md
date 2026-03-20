@@ -1,422 +1,153 @@
-# Software Requirements Specification
-## For {{project name}}
-
-Version 0.1  
-Prepared by {{author}}  
-{{organization}}  
-{{date_modified}}
-
-## Table of Contents
-<!-- TOC -->
-* [1. Introduction](#1-introduction)
-    * [1.1 Document Purpose](#11-document-purpose)
-    * [1.2 Product Scope](#12-product-scope)
-    * [1.3 Definitions, Acronyms, and Abbreviations](#13-definitions-acronyms-and-abbreviations)
-    * [1.4 References](#14-references)
-    * [1.5 Document Overview](#15-document-overview)
-* [2. Product Overview](#2-product-overview)
-    * [2.1 Product Perspective](#21-product-perspective)
-    * [2.2 Product Functions](#22-product-functions)
-    * [2.3 Product Constraints](#23-product-constraints)
-    * [2.4 User Characteristics](#24-user-characteristics)
-    * [2.5 Assumptions and Dependencies](#25-assumptions-and-dependencies)
-    * [2.6 Apportioning of Requirements](#26-apportioning-of-requirements)
-* [3. Requirements](#3-requirements)
-    * [3.1 External Interfaces](#31-external-interfaces)
-    * [3.2 Functional](#32-functional)
-    * [3.3 Quality of Service](#33-quality-of-service)
-    * [3.4 Compliance](#34-compliance)
-    * [3.5 Design and Implementation](#35-design-and-implementation)
-    * [3.6 AI/ML](#36-aiml)
-* [4. Verification](#4-verification)
-* [5. Appendixes](#5-appendixes)
-<!-- TOC -->
+Software Standards Summary
+1. IEEE Software Documentation Standards
+Purpose
 
-## Revision History
+IEEE software documentation standards (such as IEEE 830 for SRS, IEEE 1016 for design documents, now largely updated under ISO/IEC/IEEE standards) provide structured guidelines for creating clear, consistent, and complete software documentation. Their goal is to improve communication among stakeholders and ensure that software requirements and design are well understood.
 
-| Name | Date | Reason For Changes | Version |
-|------|------|--------------------|---------|
-|      |      |                    |         |
-|      |      |                    |         |
+Use in SDLC
 
-## 1. Introduction
-💬 _Provides an overview of the document and orients the reader to the system being specified._
+These standards are primarily used in:
 
-➥ Briefly summarize the SRS’s purpose, product scope, intended audience, and how the document is organized. Do not include details here; reference the relevant sections instead.
+Requirements Phase → Software Requirements Specification (SRS)
 
-### 1.1 Document Purpose
-💬 _Clarifies why this SRS exists, what it contains, and who should use it._
+Design Phase → Software Design Description (SDD)
 
-➥ State the purpose of the SRS in 2–4 sentences. Name the primary audiences (e.g., product, engineering, QA, security, compliance, operations) and how they use it across the software lifecycle.
+Testing Phase → Test plans and reports
+They support traceability throughout the SDLC.
 
-💡 Tips:
-- Emphasize that the SRS defines what the system must do, not how it will do it.
-- Mention related documents (vision/scope, architecture, roadmap, contracts) if relevant.
+Key Features
 
-### 1.2 Product Scope
-💬 _Defines the software product’s purpose, boundaries, and relationship to business goals._
+Standardized document structure (sections, templates)
 
-➥ Identify the product by name and version/release. In 3–5 sentences, describe its primary purpose, key capabilities, and intended outcomes. Clearly list inclusions and exclusions when this SRS covers part of a larger system. Focus on the “what” and “why.”
+Emphasis on clarity, completeness, and consistency
 
-💡 Tips:
-- Connect capabilities to business objectives and reference a separate vision/scope document if relevant.
-- Include a simple diagram if it clarifies boundaries within a larger system.
+Traceability between requirements, design, and testing
 
-### 1.3 Definitions, Acronyms, and Abbreviations
-➥ Help readers understand specialized terms and notation by providing a glossary of domain terms, acronyms, and abbreviations used in the SRS.
+Support for both technical and non-technical stakeholders
 
-💡 Tips:
-- Include terms that impact interpretation of requirements (e.g., “user,” “tenant,” “near real-time”).
-- Keep entries alphabetized and consistent across the document set.
+Helps reduce ambiguity and misinterpretation
 
-| Term | Definition                                                                                                                   |
-|------|------------------------------------------------------------------------------------------------------------------------------|
-| API  | Application Programming Interface - A set of definitions and protocols for building and integrating application software     |
-| SRS  | Software Requirements Specification - A document that describes the intended purpose, requirements, and nature of a software |
-| UI   | User Interface - The visual part of computer application through which a user interacts with a software                      |
+2. ISO Software Quality Standards
+Purpose
 
-### 1.4 References
-💬 _Lists external sources that are normative or informative for this SRS._
+ISO software quality standards (especially the ISO 9000 family) define general principles for quality management systems (QMS). They ensure that organizations consistently produce software that meets customer and regulatory requirements.
 
-➥ Cite standards, contracts, policies, interface specs, UX style guides, use-case docs, architectural decisions, or a vision/scope document. For each reference, include title, author/owner, version, date, and location/URL. Indicate whether each reference is normative (binding) or informative (guidance).
+Use in SDLC
 
-💡 Tips:
-- Prefer stable links or repository paths over volatile URLs.
+Used across the entire SDLC, particularly in:
 
-### 1.5 Document Overview
-💬 _Brief guide to the structure of the SRS so readers can quickly find what they need._
+Process definition and improvement
 
-➥ Summarize what each major section covers (Product Overview, Requirements, Verification, Appendixes), note any document conventions, and mention how updates and revision history are managed.
+Quality assurance and auditing
 
-💡 Tips:
-- Keep to 3–5 sentences focusing on navigation and conventions.
+Project management and delivery
 
-## 2. Product Overview
-💬 _Provides background and context influencing the product’s requirements._
+Key Features
 
-### 2.1 Product Perspective
-💬 _Places the product within a larger ecosystem or lineage._
+Focus on process quality rather than just product quality
 
-➥ Describe context and origin of the product, whether this is a new product, replacement, or member of a family. If part of a larger system, briefly explain relationships, external interfaces, and key dependencies. Include details on ownership, service level agreements (SLAs), and support models.
+Continuous improvement (Plan-Do-Check-Act cycle)
 
-💡 Tips:
-- Highlight upstream/downstream systems and ownership boundaries.
-- A high-level context diagram may help to orient the reader.
+Customer satisfaction and feedback integration
 
-### 2.2 Product Functions
-💬 _High-level summary of what the product enables users or systems to do._
+Documentation and standardization of processes
 
-➥ Provide a concise overview of the major functional areas/features. Defer detailed behaviors, data, and edge cases to Section 3.
+Internal and external audits
 
-💡 Tips:
-- 5–10 bullets are often sufficient at this level, grouping related functions logically.
-- Include a top-level data flow or use case diagram if helpful.
+3. ISO/IEC 12207 (Software Life Cycle Processes)
+Purpose
 
-### 2.3 Product Constraints
-💬 _Defines contextual limitations or conditions shaping design and implementation._
+ISO/IEC 12207 defines a comprehensive framework for software life cycle processes. It standardizes terminology and processes involved in software development, operation, and maintenance.
 
-➥ Describe constraints such as mandated interfaces, technology stacks, regulatory obligations, QoS baselines, hardware limitations, AI/ML model families, and organizational policies.
+Use in SDLC
 
-💡 Tips:
-- State constraints as verifiable "must" statements (e.g., “must use FIPS 140–3 validated crypto modules”).
-- Distinguish external/internal and mandatory/preferred constraints.
-- Avoid design decisions unless truly binding.
+Covers the entire SDLC, including:
 
-📝 Note:
-Requirements (Section 3) defines verifiable system obligations—specific behaviors or qualities the system shall exhibit in order to satisfy limits described in this section.
+Requirements analysis
 
-### 2.4 User Characteristics
-💬 _Defines the user groups and the attributes that affect requirements._
+Design and implementation
 
-➥ Identify user classes, roles, and personas, noting expertise, access levels, frequency of use, accessibility needs, and goals.
+Testing and integration
 
-💡 Tips:
-- Define user classes by behavior, not just titles.
-- Note localization and accessibility considerations that affect UI/UX requirements.
+Deployment, operation, and maintenance
 
-### 2.5 Assumptions and Dependencies
-💬 _External assumed factors or conditions, as opposed to known facts, that the project relies on._
+Key Features
 
-➥ List assumptions about environment, hardware, usage patterns, third-party components/services, and organizational support. List dependencies on external systems, libraries, or teams. For each, indicate potential impact if proven false.
+Defines primary processes (development, operation, maintenance)
 
-💡 Tips:
-- Link assumptions to risk register with owner and mitigation when available.
+Includes support processes (documentation, configuration management, QA)
 
-### 2.6 Apportioning of Requirements
-💬 _Allocation of requirements across components or increments._
+Includes organizational processes (management, improvement, training)
 
-➥ Map major requirements to subsystems, services, or releases/iterations. Use a cross-reference table to show allocation and to clearly identify deferred requirements.
+Flexible and adaptable to different project types
 
-💡 Tips:
-- Note unknown allocations explicitly and track as follow-ups.
+Promotes consistency across teams and organizations
 
-## 3. Requirements
-💬 _This section specifies **verifiable** requirements of the software product to enable design and testing._
+4. ISO/IEC 25010 (Software Product Quality Model)
+Purpose
 
-➥ State requirements to a level of detail sufficient for design and verification. Use unique identifiers, consistent keywords (shall/should/may), and clear conditions. Describe inputs, processing in response, and outputs where applicable. Reference the relevant 2.3 Product Constraints that the requirement addresses.
+ISO/IEC 25010 provides a model for evaluating software product quality. It defines characteristics and sub-characteristics that determine how good a software product is.
 
-📃 Template (applies to **all** requirements):
-```markdown
-- ID: REQ-FUNC-001
-- Title: Short title, representative of the requirement...
-- Statement: The system shall...
-- Rationale: ...
-- Acceptance Criteria: ...
-- Verification Method: Test | Analysis | Inspection | Demonstration | Other
-- More Information: Additional context. Links to related artifacts.
-```
+Use in SDLC
 
-Requirement ID schema and traceability:
-- ID format: REQ-[AREA]-[NNN]-[VER] (optional -[VER] if versioned), where AREA ∈ {FUNC, INT, PERF, SEC, REL, AVAIL, OBS, COMP, INST, BUILD, DIST, MAINT, REUSE, PORT, COST, DEAD, POC, CM, ML}.
-- Uniqueness: IDs must be unique and immutable; changes increment -[VER] and are recorded in Revision History.
-- Traceability: Each test artifact may reference the requirement ID.
+Primarily used in:
 
-💡 Tips:
-- Make each requirement testable and unambiguous, using standard metrics and avoiding vague terms (e.g., “user-friendly,” “fast”).
+Design Phase → defining quality requirements
 
-### 3.1 External Interfaces
-💬 _Specifies all external inputs and outputs, covering both required and provided interfaces._
+Testing Phase → quality evaluation and validation
 
-➥ Provide interface definitions sufficient for implementation and test.
+Maintenance Phase → performance and usability improvements
 
-💡 Tips:
-- Use interface control documents or schemas where appropriate and reference them here.
+Key Features
 
-#### 3.1.1 User Interfaces
-💬 _Describes how users interact with the system at a logical level._
+Defines two main quality models:
 
-➥ Define UI elements, flows, and standards to be followed (style guides, accessibility guidelines). Include layout constraints, common controls (e.g., help, search), keyboard shortcuts, error/empty-state behavior, and localization. Keep visual designs in a separate UI specification and reference them.
+(A) Product Quality Model (8 characteristics)
 
-💡 Tips:
-- Reference accessibility standards (e.g., WCAG) and platform-specific guidelines.
-- Consider organizing into subcategories for clarity: Usability/Accessibility (inputs/outputs and dialogs to fit user abstractions, abilities, and expectations), and Convenience.
+Functional suitability
 
-#### 3.1.2 Hardware Interfaces
-💬 _Details interactions with physical devices and platforms._
+Performance efficiency
 
-➥ Specify (un)supported device types, data/control signals, electrical or mechanical characteristics if relevant, and communication protocols. Include timing, throughput, and reliability expectations.
+Compatibility
 
-💡 Tips:
-- Reference applicable hardware specs and certification requirements.
+Usability
 
-#### 3.1.3 Software Interfaces
-💬 _Defines integrations with other software components and services._
+Reliability
 
-➥ List connected systems (name and version), required or provided services/APIs, data items/messages exchanged, communication styles/protocols, and limit/error/timeout semantics. Identify shared data and ownership.
+Security
 
-💡 Tips:
-- Capture versioning and backward compatibility policies.
-- Define authentication/authorization expectations for each integration.
+Maintainability
 
-### 3.2 Functional
-💬 _Specifies the externally observable behaviors and functions the software shall provide._
+Portability
 
-➥ Organize functional requirements by feature, use case, or service. For each, describe triggers/inputs, processing/logic (at a black-box level), outputs, and error conditions. For AI behaviors, define determinism bounds (e.g., temperature), refusal criteria, safety rules, and human review points.
+(B) Quality in Use Model
 
-💡 Tips:
-- Include edge cases and negative scenarios for completeness.
-- For AI features, include fallback behaviors and thresholds for abstention.
+Effectiveness
 
-### 3.3 Quality of Service
-💬 _Quality attributes that constrain or qualify functional behavior._
+Efficiency
 
-➥ Use specific metrics, ranges, and conditions.
+Satisfaction
 
-💡 Tips:
-- When a quality applies only to a subset of functions, reference the related requirement IDs.
-- Provide rationale when targets cut across functions to aid trade-off decisions.
+Freedom from risk
 
-#### 3.3.1 Performance
-💬 _Response time, throughput, and resource usage expectations._
+Context coverage
 
-➥ Specify timing relationships, peak/steady-state loads, and performance targets under expected conditions. Include measurement methods, environments, and acceptance thresholds. Note any real-time constraints.
+Other features:
 
-💡 Tips:
-- Include scalability targets and capacity planning assumptions.
-- Consider organizing into subcategories for clarity: Time (latency, throughput, etc.) and Space (memory, storage, bandwidth, etc.).
+Helps define measurable quality attributes
 
-#### 3.3.2 Security
-💬 _Defines the protection of data, identities, and operations._
+Supports testing and validation
 
-➥ Define authentication, authorization, data protection (in transit/at rest), auditing, and privacy requirements. Address abuse/misuse and external attacks (e.g., injection, data exfiltration, or service compromise), and include secure defaults and incident response requirements.
+Aligns technical quality with user experience
 
-💡 Tips:
-- Distinguish mandatory controls vs. recommended practices.
-- Consider organizing into subcategories for clarity: Safety (harmful external outcomes), Confidentiality (disclose data to unauthorized parties), Privacy (private data disclosed without consent), Integrity (data modified without authorization), and Availability (authorized data or resources made available when requested).
+Conclusion
 
-📝 Note:
-Place generic security controls here (3.3.2), and cross-reference from supported controls as necessary:
-- Use 3.1 External Interfaces for interface-level validation and secure protocols.
-- Use 3.4 Compliance for regulatory/contractual obligations and audit evidence.
-- Use 3.6 AI/ML for model-specific runtime protections and data governance.
+These standards work together to ensure high-quality software development:
 
-#### 3.3.3 Reliability
-💬 _Ability to consistently perform as specified._
+IEEE standards → Focus on structured documentation
 
-➥ Specify reliability metrics and techniques (e.g., MTBF, error budgets, retry/backoff, idempotency, redundancy). Define conditions under which reliability is assessed and any failover behaviors. Define graceful degradation (e.g., fallback components, cached results, AI/ML deterministic heuristics), timeout/abstain policies, and rollback to previous versions.
+ISO quality standards → Focus on process quality and management
 
-#### 3.3.4 Availability
-💬 _System uptime and readiness to deliver service._
+ISO/IEC 12207 → Defines complete lifecycle processes
 
-➥ Define availability targets, maintenance windows, and mechanisms like checkpointing, recovery, and restart. Include geographical/zone redundancy if applicable.
-
-💡 Tips:
-- Express availability in terms meaningful to users (e.g., downtime per month) and tie to SLAs/SLOs.
-- Capture scale-out/in behavior affecting availability (e.g., max failover time, quorum constraints).
-
-#### 3.3.5 Observability
-💬 _Ability to understand system state and behavior in production through telemetry._
-
-➥ Define requirements for logs, metrics, traces, and profiling: events/fields, cardinality limits, sampling, retention, and privacy/PII handling in telemetry. Specify standard labels (e.g., service, version, tenant), correlation/trace IDs propagation, and redaction policies. State SLO-aligned alert rules, dashboards, and ownership.
-
-💡 Tips:
-- Avoid maintenance-process details (keep runbooks and on-call policies in 3.5.4 Maintainability).
-
-### 3.4 Compliance
-💬 _Requirements derived to satisfy external standards, regulations, or contracts._
-
-➥ Specify mandated formats, naming conventions, accounting procedures, provider/user rights and agreements, licensing agreements, audit tracing, records retention, and reporting. For each compliance item, reference 2.3 Product Constraints if applicable, or cite the authoritative source directly.
-
-### 3.5 Design and Implementation
-💬 _Constraints or mandates affecting how the solution is designed, deployed, and maintained._
-
-#### 3.5.1 Installation
-💬 _Ensures the software runs smoothly in its target environments._
-
-➥ Define (un)supported platforms/environments, prerequisites, installation methods, environment configuration (e.g., env vars, secrets), and rollback/uninstall procedures.
-
-💡 Tips:
-- Detail automation expectations (e.g., IaC, installer scripts, container images).
-- Keep scaling mechanics (topology, multi-region) in 3.5.3 Distribution; keep scaling targets in 3.3 QoS.
-
-#### 3.5.2 Build and Delivery
-💬 _Defines the controls for building, packaging, and delivering software artifacts to ensure integrity, traceability, and reproducibility._
-
-➥ Define how source code is transformed into deployable artifacts and moved through environments. Describe expectations for build reproducibility, dependency management, licensing, configuration management, artifact verification, and release promotion.
-
-💡 Tips:
-- Cross-reference 3.5.1 Installation and 3.5.10 Change Management for environment setup, versioning, and release traceability.
-- Avoid operational topology details (those belong in 3.5.3 Distribution).
-
-#### 3.5.3 Distribution
-💬 _Addresses geographically or organizationally distributed deployments, data, and devices._
-
-➥ Specify deployment topologies, component and data distribution/replication approaches and scale-out runbooks, and constraints imposed by organizational or network structure.
-
-#### 3.5.4 Maintainability
-💬 _Attributes that make the software easier to modify, fix, and evolve._
-
-➥ Define expectations for modularity, code complexity, interfaces, coding standards, developer oriented observability, documentation, software delivery performance, and technical debt management.
-
-#### 3.5.5 Reusability
-💬 _Encourages leveraging components across products or contexts when appropriate._
-
-➥ Identify components intended for reuse and any constraints on their dependencies or technology choices. Specify modularization, API stability, packaging, and documentation to enable reuse.
-
-#### 3.5.6 Portability
-💬 _Ability to run on multiple platforms or environments with minimal changes._
-
-➥ Specify (un)supported operating systems, hardware architectures, cloud providers, or container runtimes. Define abstraction layers, configuration policies, and externalization of environment-specific settings.
-
-#### 3.5.7 Cost
-💬 _Financial considerations or cost targets._
-
-➥ State budgetary limits, cost-per-transaction targets, licensing constraints, or cloud spend envelopes that influence design decisions.
-
-💡 Tips:
-- Keep costs high-level unless contractually defined.
-- Link to a cost model or TCO assumptions where available.
-- Note variable vs. fixed cost expectations impacting scaling strategies.
-
-#### 3.5.8 Deadline
-💬 _Schedule expectations that affect scope and prioritization._
-
-➥ Specify key milestones, delivery dates, or phases/increments. Indicate dependencies between milestones and required readiness criteria.
-
-💡 Tips:
-- Use deadlines to guide apportioning of requirements (Section 2.6).
-
-#### 3.5.9 Proof of Concept
-💬 _Validates feasibility and de-risks critical assumptions before full-scale delivery._
-
-➥ Define the objectives, scope, success criteria, and timebox for any POCs. Describe what will be validated (technical, usability, performance) and how results will influence requirements or design.
-
-💡 Tips:
-- Keep POCs narrowly focused and measurable. Focus on validation goals, not implementation details.
-
-#### 3.5.10 Change Management
-💬 _Controls how changes are introduced and communicated._
-
-➥ Define change categories (breaking, additive, bugfix), approval workflow, and required artifacts (changelogs, evaluation summaries, migration guides, release notes). Specify backward/forward compatibility guarantees, client communication plans, deprecation timelines, and rollout/rollback procedures.
-
-### 3.6 AI/ML
-💬 _This section defines requirements unique to systems incorporating machine learning or data-driven components at their core. These requirements complement functional, quality, and design aspects in preceding sections but address ML-specific lifecycle, data, and ethical considerations._
-
-#### 3.6.1 Model Specification
-💬 _Defines what each model is intended to do and the measurable criteria for acceptable performance._
-
-➥ Describe model(s) purpose, scope, expected behavior, key inputs and outputs, and measurable performance objectives. Note any validation datasets, benchmarks, or versioning practices used to ensure reproducibility.
-
-💡 Tips:
-- Distinguish baseline targets from aspirational improvements and define acceptable tolerance for drift.
-
-#### 3.6.2 Data Management
-💬 _Ensures integrity, traceability, and ethical lifecycle of data used in model training, validation, and operation._
-
-➥ Specify dataset origin, ownership, consent conditions; labeling processes and quality controls; data lineage, versioning, and reproducibility (training → validation → inference); storage, access controls, and anonymization/pseudonymization standards; handling of missing, synthetic, or augmented data.
-
-#### 3.6.3 Guardrails
-💬 _Ensure that the AI system operates safely, predictably, and within approved boundaries._
-
-➥ Specify how the system validates inputs, filters or constrains outputs, and limits available actions to prevent harm, misuse, or unintended consequences. Include mechanisms to detect and respond to malicious inputs or unsafe operational conditions.
-
-💡 Tips:
-- Treat “guardrails” across input, output, and action layers.
-- Define escalation, logging, and rollback procedures when safety constraints are triggered.
-- Cross-reference 3.3.2 Security for system-level protections and 3.6.4 Ethics for normative expectations.
-
-#### 3.6.4 Ethics
-💬 _Addresses fairness, transparency, and accountability in model behavior and outcomes._
-
-➥ Define how ethical considerations will be identified, measured, and managed throughout development and operation. Include fairness objectives, explainability expectations, and documentation or review requirements.
-
-💡 Tips:
-- Use fairness metrics appropriate to context (e.g., demographic parity, equal opportunity).
-- Consider organizing into subcategories for clarity: Fairness (societal bias in outcomes), Interpretability (can inspect the model and understand outputs), and Explainability (can explain an output for a given input).
-- Coordinate with 3.6.3 Guardrails for enforcement mechanisms and 3.6.5 Human-in-the-Loop for human oversight.
-
-#### 3.6.5 Human-in-the-Loop
-💬 _Specifies the role of human oversight in decisions influenced or made by machine learning models._
-
-➥ Describe where and how human review, approval, or intervention is required. Clarify review latency or throughput expectations, escalation paths, feedback mechanisms, traceability, and auditability of human actions.
-
-💡 Tips:
-- Link to applicable roles defined in 2.4 User Characteristics.
-
-#### 3.6.6 Model Lifecycle and Operations
-💬 _Defines requirements for deploying, monitoring, retraining, and retiring models in production._
-
-➥ Outline how models transition from development to production, how their performance and data quality are monitored, and how retraining or rollback is triggered and managed. Include expectations for versioning and archival.
-
-## 4. Verification
-💬 _Describes how each requirement will be verified to provide objective evidence of compliance._
-
-➥ Outline verification methods (test, canary metrics, analysis, inspection, demonstration) and test evidence preferably in a matrix paralleling Section 3. Consider adding environment details, tools, and test data requirements.
-
-| Requirement ID | Verification Method | Test/Artifact Link | Status | Evidence           |
-|----------------|---------------------|--------------------|--------|--------------------|
-| REQ-FUNC-001   | test                | tests/UC01.md      | Passed | reports/tuc01.html |
-| REQ-SEC-003    | analysis            | threat-model.md    | WIP    |                    |
-
-💡 Tips:
-- Include both positive and negative tests and include non-functional verification (performance, security, reliability).
-- Verification artifacts may be versioned and linked to CI/CD.
-- For AI, reference Model Cards and track eval datasets’ versions and ensure reproducibility of results.
-
-## 5. Appendixes
-💬 _Optional supporting material that aids understanding without being normative._
-
-➥ Include glossaries, data dictionaries, models/diagrams, sample datasets, or change-impact analyses that support the main sections. Reference rather than duplicate content when possible.
-
-💡 Tips:
-- Keep appendixes organized and referenced from the main text.
+ISO/IEC 25010 → Defines measurable product quality
