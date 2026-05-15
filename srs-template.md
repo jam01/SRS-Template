@@ -1,10 +1,10 @@
 # Software Requirements Specification
-## For {{project name}}
+## For Qyasi
 
 Version 0.1  
-Prepared by {{author}}  
-{{organization}}  
-{{date_modified}}
+Prepared by Yousef Marey  
+Qyasi  
+05/15/2026
 
 ## Table of Contents
 <!-- TOC -->
@@ -47,20 +47,15 @@ Prepared by {{author}}
 ### 1.1 Document Purpose
 💬 _Clarifies why this SRS exists, what it contains, and who should use it._
 
-➥ State the purpose of the SRS in 2–4 sentences. Name the primary audiences (e.g., product, engineering, QA, security, compliance, operations) and how they use it across the software lifecycle.
 
-💡 Tips:
-- Emphasize that the SRS defines what the system must do, not how it will do it.
-- Mention related documents (vision/scope, architecture, roadmap, contracts) if relevant.
+The purpose of this document is that expectations of all stakeholders can be set similar. Any stakeholder has the ability to view this document, but it will mostly be used by the Engineering team.
+
 
 ### 1.2 Product Scope
 💬 _Defines the software product’s purpose, boundaries, and relationship to business goals._
 
-➥ Identify the product by name and version/release. In 3–5 sentences, describe its primary purpose, key capabilities, and intended outcomes. Clearly list inclusions and exclusions when this SRS covers part of a larger system. Focus on the “what” and “why.”
+Qyasi App for Nutrition & Fitness is a native and web application designed & developed to allow users to accomplish their health goals. Users can track their progress through capturing their lifestyle and integrate nutritional games/challenges into their life. Accomplishments and interactions with the application will require minimal manual effort from the user.
 
-💡 Tips:
-- Connect capabilities to business objectives and reference a separate vision/scope document if relevant.
-- Include a simple diagram if it clarifies boundaries within a larger system.
 
 ### 1.3 Definitions, Acronyms, and Abbreviations
 ➥ Help readers understand specialized terms and notation by providing a glossary of domain terms, acronyms, and abbreviations used in the SRS.
@@ -78,10 +73,14 @@ Prepared by {{author}}
 ### 1.4 References
 💬 _Lists external sources that are normative or informative for this SRS._
 
-➥ Cite standards, contracts, policies, interface specs, UX style guides, use-case docs, architectural decisions, or a vision/scope document. For each reference, include title, author/owner, version, date, and location/URL. Indicate whether each reference is normative (binding) or informative (guidance).
+Informative References:
 
-💡 Tips:
-- Prefer stable links or repository paths over volatile URLs.
+[Assessment of nutrition](https://pubmed.ncbi.nlm.nih.gov/31955740/)
+
+[An App to Improve Eating Habits of Adolescents and Young Adults](https://pubmed.ncbi.nlm.nih.gov/30903746/)
+
+[Perspectives and Preferences of Adult Smartphone Users Regarding Nutrition and Diet Apps](https://pubmed.ncbi.nlm.nih.gov/34328425/)
+
 
 ### 1.5 Document Overview
 💬 _Brief guide to the structure of the SRS so readers can quickly find what they need._
@@ -97,6 +96,11 @@ Prepared by {{author}}
 ### 2.1 Product Perspective
 💬 _Places the product within a larger ecosystem or lineage._
 
+The Qyasi app is an enhancement of current nutritional & fitness applications by leveraging efficient Artifiical Intelligence techinques to an extreme. It uses RAG & AI tools, compromising multiple AI agents to develop your nutritional plan. It also leverages several studies on the success of nutritional & fitness applications, especially the [Challenge2Go Concept](https://pubmed.ncbi.nlm.nih.gov/34328425/) . It also specializes in both fitness and nutrition, in which we believe both aspects are most of the times tightly coupled. 
+
+This product is owned by Yousef Marey and Dr. Rasha Eladawy as of May 15th, 2026. Equity Percentages are yet to be decided.
+
+
 ➥ Describe context and origin of the product, whether this is a new product, replacement, or member of a family. If part of a larger system, briefly explain relationships, external interfaces, and key dependencies. Include details on ownership, service level agreements (SLAs), and support models.
 
 💡 Tips:
@@ -106,17 +110,24 @@ Prepared by {{author}}
 ### 2.2 Product Functions
 💬 _High-level summary of what the product enables users or systems to do._
 
-➥ Provide a concise overview of the major functional areas/features. Defer detailed behaviors, data, and edge cases to Section 3.
+Functional Requirements include:
+   - Allow Pre-defined / AI-generated questions to be asked to the user and answers to be stored in the database
+   - Allow for capturing nutrtional details regarding food
+   - Capture with Camera nutritional details of food
+   - Allow User to record food via capture or prompting
+   - Allow Users to see their health stats
+   - Provide multiple challenges users can tackle
+   - Have an education center in the app
 
-💡 Tips:
-- 5–10 bullets are often sufficient at this level, grouping related functions logically.
-- Include a top-level data flow or use case diagram if helpful.
 
 ### 2.3 Product Constraints
 💬 _Defines contextual limitations or conditions shaping design and implementation._
 
 ➥ Describe constraints such as mandated interfaces, technology stacks, regulatory obligations, QoS baselines, hardware limitations, AI/ML model families, and organizational policies.
 
+Go to later
+Constraints:
+   - Must implement a better constraints
 💡 Tips:
 - State constraints as verifiable "must" statements (e.g., “must use FIPS 140–3 validated crypto modules”).
 - Distinguish external/internal and mandatory/preferred constraints.
@@ -130,13 +141,29 @@ Requirements (Section 3) defines verifiable system obligations—specific behavi
 
 ➥ Identify user classes, roles, and personas, noting expertise, access levels, frequency of use, accessibility needs, and goals.
 
-💡 Tips:
-- Define user classes by behavior, not just titles.
-- Note localization and accessibility considerations that affect UI/UX requirements.
+Users are grouped into 3 groups:
+1. Adult
+2. Adolscent
+3. Child
+A parent will act on behalf of a child.
+For Adult and Adolscent, we have female and male.
+
+User Groups:
+   - **Adult Male (above 16)**: Most people in this category would be an already healthy person trying to be healthier. Therefore, we should just provide common sense.
+   - **Adult Female (above 16)**: Most people in this category would be slightly overweight and trying to lose weight and are pretty concious of what they eat.
+   - **Teenage Male (between 12 and 16)**: These teenagers would like to compare themselves with their peers, they're active and they don't get easily hurt from comments from their peers
+   - **Teenage Female (between 12 and 16)**: These teenagers may be very aware of their body, and a lot of them may have mild eating disorders. Be careful when dealing with these people.
+   - **Children (above 6 and under 12 but parent acting on behalf)**: The parent would be interested in getting parental advice on what is best for their child's nutrition.
+
 
 ### 2.5 Assumptions and Dependencies
 💬 _External assumed factors or conditions, as opposed to known facts, that the project relies on._
 
+We assume the following:
+   - Cloud-based LLMs models won't skyrocket overnight and won't be that big of a cost issue for us
+   - Users will enter truthful information (realistic boundaries will be set eitherway)
+   - Cloud-based costs for DB and Servers won't exceed 30% of budget
+   - Corrective RAG would be something that is production-ready.
 ➥ List assumptions about environment, hardware, usage patterns, third-party components/services, and organizational support. List dependencies on external systems, libraries, or teams. For each, indicate potential impact if proven false.
 
 💡 Tips:
@@ -157,13 +184,84 @@ Requirements (Section 3) defines verifiable system obligations—specific behavi
 
 📃 Template (applies to **all** requirements):
 ```markdown
-- ID: REQ-FUNC-001
-- Title: Short title, representative of the requirement...
-- Statement: The system shall...
-- Rationale: ...
-- Acceptance Criteria: ...
+- ID: REQ-FUNC-001-0
+- Title: Authentication & Authorization
+- Statement: As a User, I can login and signup for an account such that no one views my personal app state
+- Acceptance Criteria: Security at Frontend / Backend / DB level 
 - Verification Method: Test | Analysis | Inspection | Demonstration | Other
 - More Information: Additional context. Links to related artifacts.
+```
+
+```markdown
+- ID: REQ-FUNC-002-0
+- Title: Capture Food
+- Statement: As a User, I can point my camera at food and a square of the food will pop up because I need verification that food is recognized.
+- Acceptance Criteria: See a square once camera pointed within reasonable time-frame
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: Additional context. Links to related artifacts.
+```
+
+```markdown
+- ID: REQ-FUNC-003-0
+- Title: Loading State for Capture Food
+- Statement: As a User, I can click capture on the camera when food is recognized where a processing screen of the picture in the background is displayed because I need validation that something is happening in the background.
+- Acceptance Criteria: See a loading spinner with food in the background. No delay between click capture and loading spinner and also no delay between loading data and loading spinner.
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: Additional context. Links to related artifacts.
+```
+
+```markdown
+- ID: REQ-FUNC-004-0
+- Title: Load Capture Food Results
+- Statement: As a User, once REQ-FUNC-003 has finished, I want to see accurate calorie count range of the food in picture, macros in food picture range, and micros range in order to allow the user to decide pessimism or optimisim or realistic. C Exact macros and micros to be disucssed later
+- Acceptance Criteria: Accurate calorie/macro/micro count tested in 5 distances and 10 foods with Dr. Rasha
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: Additional context. Links to related artifacts.
+```
+
+```markdown
+- ID: REQ-PERF-001-0
+- Title: Speed of REQ-FUNC-004-0
+- Statement: As a User, it should take less than 10 seconds for REQ-FUNC-004 to load from the moment user clicks.
+- Acceptance Criteria: Manual Testing with Timer
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: Additional context. Links to related artifacts.
+```
+
+```markdown
+- ID: REQ-FUNC-005-0
+- Title: Initial Onboard Goals
+- Statement: As a User and once I signup, I should be led to an onboarding page with a list of pre-defined questions/prompts for the user
+- Acceptance Criteria: Manual Testing with various user groups
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: Additional context. Links to related artifacts.
+```
+
+```markdown
+- ID: REQ-FUNC-006-0
+- Title: Allow for left-off on REQ-FUNC-005
+- Statement: As a User, I want to continue where I left off once logging in because I may signout of inital onboarding
+- Acceptance Criteria: Testing with different user groups and making sure previous answers stored for user and can be altered
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: Additional context. Links to related artifacts.
+```
+
+```markdown
+- ID: REQ-FUNC-007-0
+- Title: Overview After Initial Onboarding
+- Statement: As a user and after the initial onboarding is complete, I want to use at most 3 clicks to view all of what Qyasi offers
+- Acceptance Criteria: See all of what is offered by Qyasi with at most 3 clicks after onboarding
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: Additional context. Links to related artifacts.
+```
+
+```markdown
+- ID: REQ-FUNC-008-0
+- Title: Categorize on need for external help 
+- Statement: As the system, I should be able to categorize from questions in REQ-FUNC-005 if external psychological / fitness / nutritional (basically from a doctor) help is needed and that you continue at your own risk if you decide to pay
+- Acceptance Criteria: See all of what is offered by Qyasi with at most 3 clicks after onboarding
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
 ```
 
 Requirement ID schema and traceability:
