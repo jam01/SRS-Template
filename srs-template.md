@@ -213,7 +213,7 @@ We assume the following:
 ```markdown
 - ID: REQ-FUNC-004-0
 - Title: Load Capture Food Results
-- Statement: As a User, once REQ-FUNC-003 has finished, I want to see accurate calorie count range of the food in picture, macros in food picture range, and micros range in order to allow the user to decide pessimism or optimisim or realistic. C Exact macros and micros to be disucssed later
+- Statement: As a User, once REQ-FUNC-003 has finished, I want to see accurate calorie count range of the food in picture, macros in food picture range, and micros range in order to allow the user to decide pessimism or optimisim or realistic. See exact macros and micros to be disucssed later
 - Acceptance Criteria: Accurate calorie/macro/micro count tested in 5 distances and 10 foods with Dr. Rasha
 - Verification Method: Test | Analysis | Inspection | Demonstration | Other
 - More Information: Additional context. Links to related artifacts.
@@ -264,6 +264,302 @@ We assume the following:
 - More Information: We need to refer on how we can tackle that actually?
 ```
 
+```markdown
+- ID: REQ-FUNC-009-0
+- Title: Questionaire logic
+- Statement: As a user, I shall be able to go signout and continue where I left off in any questionaire
+- Acceptance Criteria: All questionaires I am able to login and previous answers saved
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+
+```markdown
+- ID: REQ-FUNC-010-0
+- Title: Questionaire-ending screen
+- Statement: As a user, I shall be able to see an overview of the questions and my answers and confirm that I want to submit the questionairre.
+- Acceptance Criteria: Manual Testing of 3 different questionaires with 3 different answer sets in each one and confirm that questions and answers are available
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+
+```markdown
+- ID: REQ-FUNC-011-0
+- Title: Profitablity
+- Statement: As a system, I should be able to divide requirements into paid-features and free-features.
+- Acceptance Criteria: Manual Testing with a local Egyptian credit card and 4 attempts to get a paid feature for free
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+
+```markdown
+- ID: REQ-FUNC-012-0
+- Title: Food Recording
+- Statement: As a user, I want to be able to record food by typing or taking a picture of food to allow for being more self-concious 
+- Acceptance Criteria: Type 2 local foods, Type 3 global foods, take Picture of 4 global foods, and take picture of 5 local foods. All of them should provide accruate measuremnt of macros.
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+
+```markdown
+- ID: REQ-FUNC-013-0
+- Title: Food Recording Usage Food Capturing
+- Statement: As a system, I want to use the same module and interface for REQ-FUNC-002 to calculate calories/macros/micros and prompt the user to add item to food history because that will keep a list of foods to eat or eaten
+- Acceptance Criteria: Manual Testing to see same interface and add calorie and macro history for the day to user if confirm prompt. Else, it should not add
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+
+```markdown
+- ID: REQ-FUNC-014-0
+- Title: Food History
+- Statement: As a user, I want a location where food history of things eaten and to be eaten are seperated and kept for user
+- Acceptance Criteria: Manual Testing when typing and prompt confirm whether eaten or to be eaten should add to respective criteria. For food, you can't take a picture of something already eaten, so you choose to be eaten.
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+```markdown
+- ID: REQ-FUNC-015-0
+- Title: Allow Transfer in Food History
+- Statement: As a user, I want to transfer foods between "to be eaten" and "eaten" because I might make a mistake in selecting
+- Acceptance Criteria: Manual Testing to see foods in their respective parts and calorie/macros should be adjusted
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+```markdown
+- ID: REQ-FUNC-016-0
+- Title: Allow Delete in Food History
+- Statement: As a user, I want to be able to delete a food in case I added it by mistake and I haven't ate it or do plan on eating it and confirmed one.
+- Acceptance Criteria: Manual Testing to see foods in their respective parts and calorie/macros should be adjusted
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+
+```markdown
+- ID: REQ-FUNC-017-0
+- Title: Add & Adjust Time of eaten in food history
+- Statement: As a user, I have to add the time I ate a particular food and I should be able to update it in the future if I made a mistake
+- Acceptance Criteria: Manual Testing to see foods in their respective parts and calorie/macros should be adjusted
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+
+```markdown
+- ID: REQ-FUNC-018-0
+- Title: Overview of Food History
+- Statement: As a system, I should have a criteria for overview as the user might not fill the food history day by day
+- Acceptance Criteria: If criteria (either deterministic defined by Dr. Rasha or AI-based) is satisifed then respective stats should be made.
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+
+```markdown
+- ID: REQ-FUNC-019-0
+- Title: Health Stats
+- Statement: As a system, I should push notification to the user every 30 days to do an inbody (or something similar) free at one of our partner locations in order for REQ-FUNC-020
+- Acceptance Criteria: **Automatic** Testing from cloud-based services should result in sending the same notification every 30 days. After 29 days and 23 hours, no notification should be sent. Within 30 days and 30 days + 2 hours, a notification should be sent
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+
+```markdown
+- ID: REQ-FUNC-020-0
+- Title: Import Health Stats
+- Statement: As a system, I should be able to import a PDF from our partners that do inbody (or something similar decided by Dr. Rasha) and the user should be able to upload it because it allows keeping track of history
+- Acceptance Criteria: Manual Testing where importing a particular PDF results in health stats to be updated. The health stats as of right now are tightly coupled with this feature and I don't know what I am dealing with.
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+
+```markdown
+- ID: REQ-FUNC-021-0
+- Title: User Configuration
+- Statement: As a user, I want to configure the app to suit my lifestyle because my lifestyle may change over time
+- Acceptance Criteria: Lifestyle is a broad word, the only thing that I can think of is waking and sleeping hours. Go back to this later
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+
+```markdown
+- ID: REQ-FUNC-022-0
+- Title: World Selection
+- Statement: As a user, I want to select M worlds from a set of N worlds open to me where M < N after onboarding questionaire is complete
+- Acceptance Criteria: There should be 0 to M worlds in-progress only after the user finished the onboarding questionaire. If the user did not finish the onboarding questionairre, the user should not be able to select worlds in frontend/backend/DB level
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+
+```markdown
+- ID: REQ-FUNC-023-0
+- Title: Challenge Division
+- Statement: As a user, I want to see 2 columns of challenges that are user-specific and general pre-defined challenges because these 2 challenges have different characteristics
+- Acceptance Criteria: A DB should differnetiate between user-specific and pre-defined. User should be able to see difference
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+
+```markdown
+- ID: REQ-FUNC-024-0
+- Title: Challenge Characterstics - 1.0
+- Statement: As the system, a challenge should have a start date and a duration
+- Acceptance Criteria: Start date is today and duration is defined in AI or pre-defined
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+
+```markdown
+- ID: REQ-FUNC-024-0
+- Title: Challenge Characterstics - 2.0
+- Statement: As the system, a pre-defined challenge should have the following on the screen: WHAT, WHY, HOW
+- Acceptance Criteria: Manual Testing and see WHAT, WHY, HOW
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+
+```markdown
+- ID: REQ-FUNC-025-0
+- Title: Challenge Characterstics - 2.1
+- Statement: As a system, the WHAT & WHY has to be static text from a database.
+- Acceptance Criteria: Manual Testing
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+
+```markdown
+- ID: REQ-FUNC-026-0
+- Title: Challenge Characterstics - 2.2
+- Statement: As a system, the HOW should be dynamic and defined with specialized diagrams discussed later as each challenge is done differently (don't let the sugar mountain increase in attidude or recording from the Food Recording Requirement).
+- Acceptance Criteria: Testing of each HOW is different and is postponed to a later version of this document.
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+
+```markdown
+- ID: REQ-FUNC-027-0
+- Title: Challenge Characterstics - 2.3
+- Statement: As the system, every pre-defined challenge is marked as recordable because it will make it easier to mark if complete or incomplete challenge.
+- Acceptance Criteria: Automatic Testing Each pre-defined challenge (defined later)
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+
+```markdown
+- ID: REQ-FUNC-028-0
+- Title: Challenge Characterstics - 2.4
+- Statement: As the system, recording of a challenge will start at M time intervals and the user is allowed to record between time M and time M + N (where N is a time offset and M is an interval length)
+- Acceptance Criteria: Automatic Testing Each pre-defined challenge (defined later)
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+
+```markdown
+- ID: REQ-FUNC-029-0
+- Title: Challenge Characterstics - 2.5
+- Statement: As the system, recording is the HOW and done differently with each pre-defined challenge. *There should not be external depenedicies in any challenge
+- Acceptance Criteria: Automatic Testing Each pre-defined challenge (defined later)
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+
+```markdown
+- ID: REQ-FUNC-030-0
+- Title: Challenge Characterstics - 3.0
+- Statement: As the system, AI-based challenges should be displayed not after the general questionairres (the first one after auth and the second one for pre-defined) but after a list of questions gotten from AI because Dr. Rasha already covered essential aspects with human questions.
+- Acceptance Criteria: Automatic Testing Each pre-defined challenge (defined later)
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+
+```markdown
+- ID: REQ-FUNC-031-0
+- Title: Challenge Characterstics - 3.1
+- Statement: As the system, questions (REQ-FUNC-030) for AI-based challenges should be shown one-by-one and processed one by one because future questions depend on previous questions
+- Acceptance Criteria: One question is shown at a time and no **lack of common sense** questions exist (don't ask if I sleep more than 5 hours continously if I sleep 4 hours only)
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+
+```markdown
+- ID: REQ-FUNC-032-0
+- Title: Challenge Characterstics - 3.2
+- Statement: As the system, questionaires for unlocking the AI-based challenges should have a limit of N amount of questions to be asked to the user.
+- Acceptance Criteria: State of questions and how many questions to ask left are sent to the AI Agent
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+
+```markdown
+- ID: REQ-FUNC-033-0
+- Title: Challenge Characterstics - 3.3
+- Statement: As the system, questionaires for unlocking the AI-based challenges shall respect an interface for question asking because AI should be declartive and not imperative.
+- Acceptance Criteria: All interfaces are tested and can be outputted from AI
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+
+```markdown
+- ID: REQ-FUNC-034-0
+- Title: Challenge Characterstics - 3.4
+- Statement: As the system, AI-based challenges shall be composed of WHAT, WHY, and HOW in order for users to understand what is the challenge, why am I doing the challenge, and how to do the challenge
+- Acceptance Criteria: There is no challenge where there isn't a WHAT, WHY, nor HOW
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+
+```markdown
+- ID: REQ-FUNC-035-0
+- Title: Challenge Characterstics - 3.5
+- Statement: As the user, WHAT and WHY will be typed from AI and sent statically as is because simplifcation is key.
+- Acceptance Criteria: No bugs reported in the WHAT and WHY section.
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+
+```markdown
+- ID: REQ-FUNC-036-0
+- Title: Challenge Characterstics - 3.6
+- Statement: As the AI Agent, I will be aware of the user's profile and questions and users'answers to questions to make the best personal challenges fro him.
+- Acceptance Criteria: Usage of LangSmith to see prompts
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+
+
+```markdown
+- ID: REQ-FUNC-037-0
+- Title: Challenge Characterstics - 3.7
+- Statement: As the AI Agent, I will respect an interface for recording user progress depending on the HOW of a challenge
+- Acceptance Criteria: No bugs found in the HOW section
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+
+```markdown
+- ID: REQ-FUNC-038-0
+- Title: Challenge Characterstics - 3.8
+- Statement: As the system, the challenge should be marked as the MAX number of points from 1 (easiest & least beneficial) to 10 (hardest & most beneficial) in order to implement a score board regarding points
+- Acceptance Criteria: Every challenge must have a MAX points number in the DB/backend/frontend
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+
+```markdown
+- ID: REQ-FUNC-040-0
+- Title: Completion Challenge Score
+- Statement: As a user, once a challenge is marked as complete and success, a number between 1 and challenge's score is added to the user's current score
+- Acceptance Criteria: On success in a challenge, a number between 1 and challenge's points is added to user's points. On failure, nothing is added to the user's current score
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+
+```markdown
+- ID: REQ-FUNC-041-0
+- Title: Ability to re-do challenge
+- Statement: the person can re
+- Acceptance Criteria: On success in a challenge, challenge's points is added to user's points. On failure, nothing is added to the user's current score
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+// ability to re-do and cancel current challenge
 Requirement ID schema and traceability:
 - ID format: REQ-[AREA]-[NNN]-[VER] (optional -[VER] if versioned), where AREA ∈ {FUNC, INT, PERF, SEC, REL, AVAIL, OBS, COMP, INST, BUILD, DIST, MAINT, REUSE, PORT, COST, DEAD, POC, CM, ML}.
 - Uniqueness: IDs must be unique and immutable; changes increment -[VER] and are recorded in Revision History.
