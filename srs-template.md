@@ -221,7 +221,7 @@ We assume the following:
 
 ```markdown
 - ID: REQ-PERF-001-0
-- Title: Speed of REQ-FUNC-004-0
+- Title: Speed of REQ-FUNC-004
 - Statement: As a User, it should take less than 10 seconds for REQ-FUNC-004 to load from the moment user clicks.
 - Acceptance Criteria: Manual Testing with Timer
 - Verification Method: Test | Analysis | Inspection | Demonstration | Other
@@ -461,6 +461,15 @@ We assume the following:
 ```
 
 ```markdown
+- ID: REQ-FUNC-042-0
+- Title: Challenge Characterstics - 2.6
+- Statement: As the system, if the user does not record in REQ-FUNC-028, then the challenge should be stopped and the option to redo must occur
+- Acceptance Criteria: Automatic Testing Each pre-defined challenge (defined later)
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+
+```markdown
 - ID: REQ-FUNC-030-0
 - Title: Challenge Characterstics - 3.0
 - Statement: As the system, AI-based challenges should be displayed not after the general questionairres (the first one after auth and the second one for pre-defined) but after a list of questions gotten from AI because Dr. Rasha already covered essential aspects with human questions.
@@ -554,12 +563,156 @@ We assume the following:
 ```markdown
 - ID: REQ-FUNC-041-0
 - Title: Ability to re-do challenge
-- Statement: the person can re
-- Acceptance Criteria: On success in a challenge, challenge's points is added to user's points. On failure, nothing is added to the user's current score
+- Statement: As a user, I can re-do a challenge because maybe to get a higher score or just for fun
+- Acceptance Criteria: A challenge can be started even if the challenge was completed by the same user
 - Verification Method: Test | Analysis | Inspection | Demonstration | Other
 - More Information: We need to refer on how we can tackle that actually?
 ```
-// ability to re-do and cancel current challenge
+
+```markdown
+- ID: REQ-FUNC-043-0
+- Title: Highest Score in Challenge
+- Statement: As the system, I will only add the highest score for a given challenge to the user's score
+- Acceptance Criteria: Complete the same challenge more than once and make sure that only the highest score is added.
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+
+```markdown
+- ID: REQ-FUNC-044-0
+- Title: Ability to Cancel Challenge
+- Statement: As a user, I want the ability to cancel a challenge in-progress and nothing will be added to score
+- Acceptance Criteria: A user's state does not include the challenge anymore and nothing is added to the score
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+
+```markdown
+- ID: REQ-FUNC-045-0
+- Title: Education Center
+- Statement: As a user, I want an optional school where lessons opened up based on scores of challenges.
+- Acceptance Criteria: A lesson depends on the challenges completed and their respective scores
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+
+```markdown
+- ID: REQ-FUNC-046-0
+- Title: Lesson Open
+- Statement: As the system, I want each lesson to open up based on N PRE-DEFINED challenge completed + their respective scores. 
+- Acceptance Criteria: A lesson depends on the challenges completed and their respective scores
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: A higher-order function that returns a function would be something to look into
+```
+
+```markdown
+- ID: REQ-FUNC-047-0
+- Title: Lesson Conceptually Coupled
+- Statement: As the system, I want each lesson to be conceptually tightly coupled to their respective challenge.
+- Acceptance Criteria: Dr. Rasha will state if the challenge/s is/are related to the lesson or not
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+
+```markdown
+- ID: REQ-FUNC-048-0
+- Title: Format of Lesson
+- Statement: As the user, I want the format of the lesson to be an article written in a markdown format.
+- Acceptance Criteria: Make sure their are headings and subheadings
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+
+```markdown
+- ID: REQ-FUNC-049-0
+- Title: Length of Lesson
+- Statement: As the user, the reading time for the length of a lesson should not exceed M minutes of average reading time.
+- Acceptance Criteria: Manual Inspection & Common Sense would be good enough
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+
+```markdown
+- ID: REQ-FUNC-050-0
+- Title: PDF Format
+- Statement: As the user, I want to be able to convert a lesson to a PDF format because I may want to print.
+- Acceptance Criteria: Manual Inspection & Common Sense would be good enough
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+
+```markdown
+- ID: REQ-FUNC-051-0
+- Title: End Of Challenge - 1
+- Statement: As the system, I want to prompt the user N reflective questions AFTER the challenge is completed and a score is given.
+- Acceptance Criteria: Make sure a score is given before answers to reflective questions
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+
+```markdown
+- ID: REQ-FUNC-052-0
+- Title: End Of Challenge - 2
+- Statement: As the system, I want the reflective questions to be AI-based and one-by-one
+- Acceptance Criteria: Make sure it's not the same each time?
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+
+```markdown
+- ID: REQ-FUNC-053-0
+- Title: End Of Challenge - 3
+- Statement: As the system, I want the reflective questions to be optional and that a VALID answer would increase their score by N points in all challenges
+- Acceptance Criteria: Make a list of valid and invalid answers. Valid answers for all chosen challenges should increase the score by N and invalid answers should not increase score
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+
+```markdown
+- ID: REQ-FUNC-054-0
+- Title: End Of Challenge - 4
+- Statement: As a user, if I enter an invalid answer for the reflective question, say "dasfadsgas", then I should be prompted to try again or skip.
+- Acceptance Criteria: Make sure trying again N times invalid and last one valid should increase score.
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+
+```markdown
+- ID: REQ-FUNC-055-0
+- Title: End Of Challenge - 5
+- Statement: As the system, if the user enters an invalid answer N times, a modal should open "sorry, maximum attempts allowed"
+- Acceptance Criteria: Make sure trying that the user cannot respond to the questions after N invalid answers 
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+```markdown
+- ID: REQ-FUNC-056-0
+- Title: Food Database
+- Statement: As the system, the food database starts off empty for the entire app for everyone because will be added.
+- Acceptance Criteria: Database should be empty before first customer uses food capturing
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+
+```markdown
+- ID: REQ-FUNC-057-0
+- Title: Food Database Fetching
+- Statement: As the system, I will fetch from the food database using semantic search where if no food fetched, then we look up from normal LLM and add that to the LLM for future use. Else, we return the fetched data from the database
+- Acceptance Criteria: Fetching data from non-existant food in DB should add to the DB. Fetching if already in DB should not do an LLM call to OpenAI or whatever provider
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+
+```markdown
+- ID: REQ-FUNC-058-0
+- Title: Web Subset
+- Statement: As a user, I can use the web version which has a subset of features from the native application
+- Acceptance Criteria: Force myself to access native features on the web, and it should not work
+- Verification Method: Test | Analysis | Inspection | Demonstration | Other
+- More Information: We need to refer on how we can tackle that actually?
+```
+
+
 Requirement ID schema and traceability:
 - ID format: REQ-[AREA]-[NNN]-[VER] (optional -[VER] if versioned), where AREA ∈ {FUNC, INT, PERF, SEC, REL, AVAIL, OBS, COMP, INST, BUILD, DIST, MAINT, REUSE, PORT, COST, DEAD, POC, CM, ML}.
 - Uniqueness: IDs must be unique and immutable; changes increment -[VER] and are recorded in Revision History.
